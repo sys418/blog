@@ -1,7 +1,9 @@
 {
   "show": false,
-  "image": "https://domain.com/banner.jpg",
-  "custom_text_bottom": "Anda akan diarahkan ke browser",
-  "url_redirect": "https://google.com",
-  "redirect_seconds": 5
+  "image": "https://guanyinlite.my.id/yin-banner-dark.jpg",
+  "text": "Please update YIN app to the latest version.",
+  "button": "UPDATE",
+  "redirect": true,
+  "redirect_url": "https://guanyinlite.my.id/yinapp.html",
+  "redirect_seconds": 15
 }
